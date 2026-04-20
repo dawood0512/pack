@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SourceFileCollection xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Profile>Reach</Profile>
+  <Platform>DesktopGL</Platform>
+  <Config />
+  <SourceFiles>
+    <File>/Users/dawood/Desktop/packman3/MyGame/Content/pac_man_fruits-1.png</File>
+    <File>/Users/dawood/Desktop/packman3/MyGame/Content/pacman_pellets.png</File>
+    <File>/Users/dawood/Desktop/packman3/MyGame/Content/pacman.png</File>
+    <File>/Users/dawood/Desktop/packman3/MyGame/Content/SpriteSheet.png</File>
+    <File>/Users/dawood/Desktop/packman3/MyGame/Content/Tileset.png</File>
+  </SourceFiles>
+  <DestFiles>
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+  </DestFiles>
+</SourceFileCollection>

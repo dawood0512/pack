@@ -1,0 +1,6 @@
+Source File,Dest File,Processor Type,Content Type,Source File Size,Dest File Size,Build Seconds
+"/Users/dawood/Desktop/packman3/MyGame/Content/pac_man_fruits-1.png","/Users/dawood/Desktop/packman3/MyGame/Content/bin/DesktopGL/pac_man_fruits-1.xnb","TextureProcessor","Texture2DContent",644,2677,0.055071
+"/Users/dawood/Desktop/packman3/MyGame/Content/pacman_pellets.png","/Users/dawood/Desktop/packman3/MyGame/Content/bin/DesktopGL/pacman_pellets.xnb","TextureProcessor","Texture2DContent",199,4181,0.000796
+"/Users/dawood/Desktop/packman3/MyGame/Content/pacman.png","/Users/dawood/Desktop/packman3/MyGame/Content/bin/DesktopGL/pacman.xnb","TextureProcessor","Texture2DContent",4659,25685,0.001691
+"/Users/dawood/Desktop/packman3/MyGame/Content/SpriteSheet.png","/Users/dawood/Desktop/packman3/MyGame/Content/bin/DesktopGL/SpriteSheet.xnb","TextureProcessor","Texture2DContent",3391,60565,0.003452
+"/Users/dawood/Desktop/packman3/MyGame/Content/Tileset.png","/Users/dawood/Desktop/packman3/MyGame/Content/bin/DesktopGL/Tileset.xnb","TextureProcessor","Texture2DContent",1385,68729,0.001687
